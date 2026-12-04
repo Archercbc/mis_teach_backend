@@ -33,7 +33,7 @@ for directory in [DATA_DIR, PDF_DIR, KNOWLEDGE_DB_DIR, OUTPUT_DIR]:
 
 # Gemini API 配置
 GEMINI_CONFIG = {
-    "api_key": os.getenv("GEMINI_API_KEY") or os.getenv("AI_API_KEYS", "AIzaSyBad7mpaX-fPPtpjbcgZ1JpKOBPJZJkmf4"),
+    "api_key": os.getenv("GEMINI_API_KEY") or os.getenv("AI_API_KEYS", ""),
     "model": "gemini-2.5-flash",
     "temperature": 0.7,
     "top_p": 0.8,

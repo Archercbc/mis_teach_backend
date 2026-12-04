@@ -13,9 +13,6 @@ from typing import Dict, Any, List, Optional
 from accessories import init_gemini, init_ollama
 
 
-# ========== Gemini API Key ==========
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "AIzaSyBad7mpaX-fPPtpjbcgZ1JpKOBPJZJkmf4")
-
 # ========== 提示詞定義 ==========
 main_agent_prompt_template = """
 你是「計算機概論判題系統」中的主代理人 Gemini 2.0。
